@@ -1,0 +1,110 @@
+<html>
+<head>
+    <style>
+        .cointainer{
+            display:grid;
+            grid-template-areas:
+            'header'
+            'menu'
+            'content'
+            'main'
+            'footer';
+            background-color: white;
+            gap:10px;
+        }
+        .header{
+            background-color: pink;
+            color:black;
+            padding:12px;
+            font-size:40px;
+            text-align: center;
+            grid-area: header;
+        }
+        .menu{
+            grid-area: menu;
+        }
+        .menu ul{
+            margin:0;
+            padding: 0;
+            list-style-type: none;
+        }
+        .menu li{
+            color:white;
+            background-color: dodgerblue;
+            padding: 12px;
+            margin: 12px;
+        }
+        .menu li:hover{
+            background-color: lightblue;
+            color: black;
+        }
+        .content{
+            grid-area: content;
+        }
+        .content > h1{
+            font-size: 40px;
+            
+            margin-left: 10px;
+           
+        }
+        .content >p{
+            font-size: 30px;
+            margin-top: 20px;
+        }
+        .main{
+            grid-area: main;
+            border: 1px solid black;
+            width:500px;
+             background-color: lightcoral;
+        }
+        .main h1{
+            font-size: 30px;
+            margin-left: 10px;
+        }
+        .main ul{
+           
+            font-size: 20px;
+        }
+        .footer{
+            grid-area: footer;
+            background-color: hotpink;
+            text-align: center;
+            font-size: 30px;
+        }
+        @media (min-width:1200px){
+            .header{grid-area: 1/span 6;}
+            .menu{grid-area:2/span 1;}
+            .content{grid-area:2/span 4;}
+            .main{grid-area: 2/span 1;}
+            .footer{grid-area: 3/span 6;}
+        }
+        </style>
+        </head>
+        <body>
+            <div class="container">
+                <div class="header">china</div>
+                <div class="menu">
+                <ul>
+                    <li>aaa</li>
+                    <li>bbb</li>
+                    <li>ccc</li>
+                    <li>ddd</li>
+                </ul>
+                </div>
+                <div class="content">
+                    <h1>the city</h1>
+                   <p>Chania is the capital of the Chania region on the island of Crete.Chania lies along the north west coast of the island Crete.</p>
+                </div>
+                <div class="main">
+                    <h1>fact</h1>
+                    <ul>
+                     <li>Chania is a city on the island of Crete</li>
+                     <li>Crete is a Greek island in the Mediterranean Sea</li>
+                     </ul>
+                </div>
+                <div class="footer"><h1>footer</h1></div>
+                
+
+            </div>
+        </body>
+        </html>

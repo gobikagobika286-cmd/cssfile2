@@ -1,0 +1,33 @@
+<html>
+<head>
+    <style>
+        body{
+            text-align: center;
+            margin:50px;
+        }
+        div{
+            position:relative;
+            border-bottom:1px dotted black;
+            display:inline-block;
+
+        }
+        span{
+            position:absolute;
+            background-color: pink;
+            color:black;
+            padding:2px 3px;
+            visibility: hidden;
+            bottom:100%; /* top:100% -- they will display in bottom */
+            width:130px;
+            left:65%;
+            margin-left: -65px;
+        }
+        div:hover span{
+            visibility: visible;
+        }
+        </style>
+        </head>
+        <body>
+            <div>tooltip<span>sometext</span></div>
+        </body>
+</html>

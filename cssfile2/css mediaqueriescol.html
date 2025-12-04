@@ -1,0 +1,50 @@
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" initial-scale="1">
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        .cointainer{
+            display:flex;
+           flex-wrap:wrap;
+        }
+        .column{
+            flex:25%;
+            padding: 20px;
+        }
+
+        @media screen and (max-width:820px){
+            .column{
+                flex:50%;
+            }
+        }
+        @media screen and (max-width:600px){
+            .cointainer{
+                flex-direction: column;
+            }
+            
+        }
+        </style>
+</head>
+<body>
+    <div class="container">
+        <div class="column" style="background-color: #aaa;">
+        <p>column 1</p>
+        <p>some text</p>
+        </div>
+        <div class="column" style="background-color: #bbb;">
+            <p>column 2</p>
+            <p>some text</p>
+        </div>
+        
+            <div class="column" style="background-color: #ccc;">
+            <p>column 3</p>
+            <p>some text</p>
+        </div>
+        <div class="column" style="background-color: #ddd;">
+            <p>column 4</p>
+            <p>some text</p>
+        </div>
+</body>
+</html>

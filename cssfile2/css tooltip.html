@@ -1,0 +1,43 @@
+<html>
+<head>
+    <style>
+        body{
+            text-align: center;
+            margin:50px;
+        }
+        div{
+            position:relative;
+            border-bottom:2px dotted black;
+            display:inline-block;
+        }
+        span{
+            width:120px;
+            position: absolute;
+            background-color: aquamarine;
+            color:black;
+            padding:3px 5px;
+            border-radius: 4px;
+            left:105%;
+            visibility:hidden;
+           
+        }
+        div:hover span{
+            visibility: visible;
+
+        }
+        div span::after {
+            content:"";
+           position:absolute;
+           right:100%;
+           top: 50%;
+           margin-left: -5px;
+          border-width: 5px;
+            border-style:solid;
+            border-color:  transparent black transparent transparent;
+        }
+        </style>
+</head>
+<body>
+</body>
+    <div> <b>tooltip </b><span> sometext </span> </div>
+</html>

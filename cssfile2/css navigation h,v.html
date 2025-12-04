@@ -1,0 +1,43 @@
+<html>
+<head>
+<style>
+ul{
+list-style-type:none;
+padding:0;
+margin:0;
+background-color:lightgrey;
+border:1px solid black;
+width:400px;
+flex-wrap:wrap;/* horizontal ah venuna display flex kudukanum */
+}
+ul li a{
+display:block;
+padding:12px 14px;
+color:white;
+text-decoration:none;
+}
+li {
+text-align:center;
+border-bottom:1px solid black;
+}
+li:last-child{
+border-bottom:none;
+}
+ul li a:hover:not(.active){
+background-color:gray;
+color:red;
+}
+.active{
+background-color:salmon;
+}
+</style>
+</head>
+<body>
+<ul>
+<li><a href="#">home</a></li>
+<li><a href="#">about</a></li>
+<li><a href="#" class="active">contact</a></li>
+<li><a href="#">us</a></li>
+</ul>
+</body>
+</html>
